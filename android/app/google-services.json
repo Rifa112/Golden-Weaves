@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "452676271764",
+    "project_id": "golden-weaves",
+    "storage_bucket": "golden-weaves.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452676271764:android:b1d7df04c66d6ccf12fe81",
+        "android_client_info": {
+          "package_name": "com.goldenweaves.golden_weaves"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGOKXdZEbdmMUg-dcgBBj574LWJBrTUN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
